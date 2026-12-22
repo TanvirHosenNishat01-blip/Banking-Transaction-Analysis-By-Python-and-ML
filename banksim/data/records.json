@@ -1,0 +1,182 @@
+[
+  {
+    "row_id": 461413,
+    "step": 144,
+    "customer": "C299734038",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 20.02,
+    "fraud": 0
+  },
+  {
+    "row_id": 461436,
+    "step": 144,
+    "customer": "C383368009",
+    "merchant": "M85975013",
+    "category": "es_food",
+    "amount": 32.81,
+    "fraud": 0
+  },
+  {
+    "row_id": 461446,
+    "step": 144,
+    "customer": "C979437396",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 12.72,
+    "fraud": 0
+  },
+  {
+    "row_id": 461448,
+    "step": 144,
+    "customer": "C776775180",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 41.83,
+    "fraud": 0
+  },
+  {
+    "row_id": 461483,
+    "step": 144,
+    "customer": "C564489242",
+    "merchant": "M348934600",
+    "category": "es_transportation",
+    "amount": 25.33,
+    "fraud": 0
+  },
+  {
+    "row_id": 461500,
+    "step": 144,
+    "customer": "C1806072501",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 7.33,
+    "fraud": 0
+  },
+  {
+    "row_id": 461502,
+    "step": 144,
+    "customer": "C1663641926",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 34.83,
+    "fraud": 0
+  },
+  {
+    "row_id": 461523,
+    "step": 144,
+    "customer": "C1535009453",
+    "merchant": "M348934600",
+    "category": "es_transportation",
+    "amount": 18.98,
+    "fraud": 0
+  },
+  {
+    "row_id": 461528,
+    "step": 144,
+    "customer": "C735563623",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 45.9,
+    "fraud": 0
+  },
+  {
+    "row_id": 461532,
+    "step": 144,
+    "customer": "C1936493073",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 6.64,
+    "fraud": 0
+  },
+  {
+    "row_id": 461534,
+    "step": 144,
+    "customer": "C974315171",
+    "merchant": "M85975013",
+    "category": "es_food",
+    "amount": 34.54,
+    "fraud": 0
+  },
+  {
+    "row_id": 461540,
+    "step": 144,
+    "customer": "C1457086535",
+    "merchant": "M1946091778",
+    "category": "es_wellnessandbeauty",
+    "amount": 42.08,
+    "fraud": 0
+  },
+  {
+    "row_id": 461552,
+    "step": 144,
+    "customer": "C1421006824",
+    "merchant": "M1823072687",
+    "category": "es_transportation",
+    "amount": 23.99,
+    "fraud": 0
+  },
+  {
+    "row_id": 461555,
+    "step": 144,
+    "customer": "C632538178",
+    "merchant": "M348934600",
+    "category": "es_transportation",
+    "amount": 23.56,
+    "fraud": 0
+  },
+  {
+    "row_id": 461562,
+    "step": 144,
+    "customer": "C1362863442",
+    "merchant": "M348934600",
+    "category": "es_transportation",
+    "amount": 4.84,
+    "fraud": 0
+  },
+  {
+    "row_id": 461860,
+    "step": 144,
+    "customer": "C1312615175",
+    "merchant": "M3697346",
+    "category": "es_leisure",
+    "amount": 306.62,
+    "fraud": 1
+  },
+  {
+    "row_id": 463703,
+    "step": 144,
+    "customer": "C245117318",
+    "merchant": "M980657600",
+    "category": "es_sportsandtoys",
+    "amount": 34.33,
+    "fraud": 1
+  },
+  {
+    "row_id": 463915,
+    "step": 144,
+    "customer": "C719449879",
+    "merchant": "M480139044",
+    "category": "es_health",
+    "amount": 324.08,
+    "fraud": 1
+  },
+  {
+    "row_id": 464700,
+    "step": 144,
+    "customer": "C932908444",
+    "merchant": "M732195782",
+    "category": "es_travel",
+    "amount": 1805.26,
+    "fraud": 1
+  },
+  {
+    "row_id": 465368,
+    "step": 145,
+    "customer": "C2004941826",
+    "merchant": "M480139044",
+    "category": "es_health",
+    "amount": 290.49,
+    "fraud": 1
+  }
+]
